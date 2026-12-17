@@ -4,6 +4,9 @@
 using namespace std;
 int main()
 {
+    /*
+    enum type_name: a set of int consts represented by identifiers.  
+    */
     string input;
     int numofwords = 0, initVowelcount = 0, repeatedwordcount = 0;
     int at_least_twice = 0, word_length[16] = {}, alphabet[26] = {};
